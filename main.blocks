@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="a}[AuA71no%qG62UOG{9">number</variable></variables><block type="device_gesture_event" id="R=Gf2ec(xSIoFz[zEmg]" x="-829" y="-411"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_clear_display" id="8[AqfZ5$(m|{t()-7#An"><next><block type="variables_set" id="|;K~RwhD;50V%)/p}[qb"><field name="VAR" id="a}[AuA71no%qG62UOG{9">number</field><value name="VALUE"><shadow type="math_number" id="$-q@#9z8,wCn[L,e,T*:"><field name="NUM">0</field></shadow><block type="device_random" id="oxZ}(|k616ouH0^b{@ti"><value name="min"><shadow type="math_number" id="c9VF)flIv4Zk8c5J(jtR"><field name="NUM">1</field></shadow></value><value name="limit"><shadow type="math_number" id="sGcu+#l({pD%[w;~7Mw5"><field name="NUM">6</field></shadow></value></block></value><next><block type="controls_if" id="w6##V=J,|c*MOT|py)[b"><mutation elseif="4" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="CDP1=GFZ0U/CAd~gbY|F"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="1G/a?oIxX)nR(uwo,0!*"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="lQB}th{m|NI#qdBK!G32"><field name="NUM">0</field></shadow><block type="variables_get" id="N45u=IfMQ$X?8CqKrCJc"><field name="VAR" id="a}[AuA71no%qG62UOG{9">number</field></block></value><value name="B"><shadow type="math_number" id=")j(qA/Ts-c0=BY60`}ay"><field name="NUM">1</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="`f*F^X/XNU7xkd%%}Xr("><field name="LEDS">`
+        . . . . . 
+        . . # . . 
+        . # # # . 
+        . . # . . 
+        . . . . .
+        `</field></block></statement><value name="IF1"><shadow type="logic_boolean" id="#|=T0Wi_~gmytf@@%Vu/"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="S7]~u})/CoPFdAI$^OxL"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="o33./t9[g@SV%Hx1b:D@"><field name="NUM">0</field></shadow><block type="variables_get" id="^AVh|()kzm^_kw4LTihM"><field name="VAR" id="a}[AuA71no%qG62UOG{9">number</field></block></value><value name="B"><shadow type="math_number" id=",9[swh.zoAdTa7yFmKFD"><field name="NUM">2</field></shadow></value></block></value><statement name="DO1"><block type="device_show_leds" id="X[!]Qo[|ZA8Kvl{imnNi"><field name="LEDS">`
+        . . . . . 
+        # # . # # 
+        # # . # # 
+        . . . . . 
+        . . . . .
+        `</field></block></statement><value name="IF2"><shadow type="logic_boolean" id="3Jx_$w~+iY]_mo4Mw_r+"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="K_b7n/@TjfOT[$/la?Jq"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id=".q$w@~^V[gM3s]*^bM#u"><field name="NUM">0</field></shadow><block type="variables_get" id="V10L,enkl9GBjLK1K{$B"><field name="VAR" id="a}[AuA71no%qG62UOG{9">number</field></block></value><value name="B"><shadow type="math_number" id="tSRs_O/8RV,.k%:3$k#M"><field name="NUM">3</field></shadow></value></block></value><statement name="DO2"><block type="device_show_leds" id="a5]hQJ#c0zK1{#}];dsr"><field name="LEDS">`
+        . . . # # 
+        . . # . # 
+        . # # # . 
+        # . # . . 
+        # # . . .
+        `</field></block></statement><value name="IF3"><shadow type="logic_boolean" id="c(#=qMYr|SjQR_Ck2J7t"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="6AX~P3.r}TA^96@TabOW"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="Y/!*5c{V#5Xlfq3X*bIe"><field name="NUM">0</field></shadow><block type="variables_get" id="AQk4m:*^SFS)kdN0!1w["><field name="VAR" id="a}[AuA71no%qG62UOG{9">number</field></block></value><value name="B"><shadow type="math_number" id="Fz0(zwTiAU*x^y}4_|C9"><field name="NUM">4</field></shadow></value></block></value><statement name="DO3"><block type="device_show_leds" id="OIkMCqKI%nQlkXuuASu7"><field name="LEDS">`
+        # # . # # 
+        # # . # # 
+        . . . . . 
+        # # . # # 
+        # # . # #
+        `</field></block></statement><value name="IF4"><shadow type="logic_boolean" id="h.*vY1zZ{(!#q8QQ51kJ"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="rW@s?tKfL432+[hHyDE4"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="Pz-=]+3[mJLiYcX}}.Pe"><field name="NUM">0</field></shadow><block type="variables_get" id="2V[;uBO[q46.^yebdtyi"><field name="VAR" id="a}[AuA71no%qG62UOG{9">number</field></block></value><value name="B"><shadow type="math_number" id="reiX^u$3U8TCUbW3?D{!"><field name="NUM">5</field></shadow></value></block></value><statement name="DO4"><block type="device_show_leds" id="6f.[4!~_dVN1Hp4Sra8f"><field name="LEDS">`
+        # # . # # 
+        # . # . # 
+        . # # # . 
+        # . # . # 
+        # # . # #
+        `</field></block></statement><statement name="ELSE"><block type="device_show_leds" id="WxBsdAyJWk2SKyQ9Qg$s"><field name="LEDS">`
+        # # . # # 
+        . . . . . 
+        # # . # # 
+        . . . . . 
+        # # . # #
+        `</field></block></statement></block></next></block></next></block></statement></block><block type="device_button_event" id="EBknC)yS++:tc;2cyvD0" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_clear_display" id="qH-vX158`YiFo%m8rg}["></block></statement></block></xml>
